@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,19 +12,22 @@
 
 <body>
     <header>
-    <h1 id="titulo">Excusómetro</h1>
-    <p>Excusas que necesitan supervisión profesional</p>
+        <h1 id="titulo">Excusómetro</h1>
+        <p>Excusas que necesitan supervisión profesional</p>
     </header>
+
     <nav>
-        <a href="#que hacemos?">Que hacemos?</a>
+        <a href="#que-hacemos">Que hacemos?</a>
         <a href="#valorar-excusas">Valorar excusas</a>
         <a href="#detector-excusas">Detector de excusas</a>
+        <a href="#registro">Registrar excusa</a>
         <a href="#estado">Estado del sistema</a>
     </nav>
+
     <main>
-        <section class="como"; id="que hacemos?">
-            <h2 >Que hacemos?</h2>
-            <p>Actualizamos excusas académicas mediante tecnologia poco fiable </p>
+        <section class="como" id="que-hacemos">
+            <h2>Que hacemos?</h2>
+            <p>Actualizamos excusas académicas mediante tecnologia poco fiable</p>
             <ul>
                 <li>Github no funcionaba</li>
                 <li>Se me ha borrado</li>
@@ -34,9 +37,9 @@
                 <li>Mi internet no funciona</li>
             </ul>
         </section>
+
         <section class="como" id="valorar-excusas">
             <h2>Excusas más frecuentes</h2>
-
             <p>
                 Después de años de investigación de campo, estas son algunas de las
                 especies más frecuentes:
@@ -44,49 +47,166 @@
 
             <article class="excusa">
                 <h3>Yo juraría que lo había subido</h3>
-                <p>Excusa habitual cuando el archivo no aparece </p>
+                <p>Excusa habitual cuando el archivo no aparece</p>
+                <a href="expediente.html">Abrir expediente →</a>
             </article>
+
             <article class="excusa">
                 <h3>En mi ordenador sí funcionaba</h3>
                 <p>Una de las grandes aportaciones de la infomática</p>
+                <a href="expediente.html">Abrir expediente →</a>
             </article>
+
             <article class="excusa">
                 <h3>GitHub estaba raro</h3>
-                <p>Diagnóstico técnico ampliamente utilizado </p>
+                <p>Diagnóstico técnico ampliamente utilizado</p>
+                <a href="expediente.html">Abrir expediente →</a>
             </article>
+
             <h3 id="ejemplos">Ejemplos:</h3>
-<select id="excusa">
-    <option value="yo-juraria">Yo juraría que lo había subido</option>
-    <option value="en-mi-ordenador">En mi ordenador sí funcionaba</option>
-    <option value="github-raro">GitHub estaba raro</option>
-    <option value="pensaba-para-la-semana-que-viene">Pensaba que era para la semana que viene</option>
-    <option value="lo-tenia-hecho">Lo tenía hecho, pero no encuentro el archivo</option>
-</select>
-</section>
-  <section class="evidencias">
-    <img src="Imagenes/expediente1.png" alt="Imagen evidencia 1">
-    <img src="ruta/a/imagen2.jpg" alt="Imagen evidencia 2">
-    link: <a href="expediente.html">Expediente</a>
-  </section>  
+            <select id="excusa">
+                <option value="yo-juraria">Yo juraría que lo había subido</option>
+                <option value="en-mi-ordenador">En mi ordenador sí funcionaba</option>
+                <option value="github-raro">GitHub estaba raro</option>
+                <option value="pensaba-para-la-semana-que-viene">Pensaba que era para la semana que viene</option>
+                <option value="lo-tenia-hecho">Lo tenía hecho, pero no encuentro el archivo</option>
+            </select>
+        </section>
+
+        <section class="evidencias">
+            <h2>Evidencias recogidas</h2>
+            <div class="grid-evidencias">
+                <figure class="evidencia">
+                    <img src="Imagenes/expediente1.png" alt="Imagen evidencia 1">
+                    <figcaption>Evidencia 01</figcaption>
+                </figure>
+                <figure class="evidencia">
+                    <img src="Imagenes/expediente1.png" alt="Imagen evidencia 2">
+                    <figcaption>Evidencia 02</figcaption>
+                </figure>
+            </div>
+            <p class="volver">
+                <a href="expediente.html">Ver expediente completo →</a>
+            </p>
+        </section>  
         
         <section id="detector-excusas">
             <h2>Detector de excusas</h2>
             <p>Sistema experimental para analizar excusas academicas</p>
         </section>
+
+        <section id="registro">
+            <h2>Registrar una excusa</h2>
+            <p>Introdueix les teves dades i la declaració de l'incident:</p>
+
+            <form class="form-excusa" action="mailto:xavisauque1@gmail.com" method="POST">
+                <div class="campo">
+                    <label for="nom">Nom:</label>
+                    <input type="text" id="nom" name="nom" required minlength="2" maxlength="50">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correu electrònic:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="date">Fecha del incidente:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="campo">
+                    <label for="poblacio">Població:</label>
+                    <select id="poblacio" name="poblacio" required>
+                        <option value="barcelona">Barcelona</option>
+                        <option value="girona">Girona</option>
+                        <option value="lleida">Lleida</option>
+                        <option value="tarragona">Tarragona</option>
+                        <option value="altres">Altres</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>Gènere:</legend>
+                    <label for="home">
+                        <input type="radio" id="home" name="genere" value="home" required>
+                        Home
+                    </label>
+                    <label for="dona">
+                        <input type="radio" id="dona" name="genere" value="dona" required>
+                        Dona
+                    </label>
+                    <label for="nocontesto">
+                        <input type="radio" id="nocontesto" name="genere" value="nocontesto" required>
+                        No contesto
+                    </label>
+                </fieldset>
+
+                <fieldset class="campo">
+                    <legend>Nacionalitat:</legend>
+                    <label for="espanya">
+                        <input type="radio" id="espanya" name="nacionalitat" value="espanya" required>
+                        Espanya
+                    </label>
+                    <label for="franca">
+                        <input type="radio" id="franca" name="nacionalitat" value="franca" required>
+                        França
+                    </label>
+                    <label for="altres">
+                        <input type="radio" id="altres" name="nacionalitat" value="altres" required>
+                        Altres
+                    </label>
+                </fieldset>
+
+                <div class="campo campo-check">
+                    <label for="accepto">
+                        <input type="checkbox" id="accepto" name="accepto" required>
+                        Accepto els termes i condicions
+                    </label>
+                </div>
+
+                <div class="campo">
+                    <label for="comentari">Declaració completa:</label>
+                    <textarea id="comentari" name="comentari" rows="6" minlength="20" maxlength="500" required></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Esborrar</button>
+            </form>
+        </section>
+
         <section id="estado">
-            <div class="dato-estado">
-            <span class="etiqueta">Dudosa credibilidad</span>
-            </div>
             <h2 id="estado-2">Estado del sistema</h2>
             <p>Actualmente operativo y en funcionamiento</p>
             <p>Índice de credibilidad medio del trimestre: información clasificada.</p>
+
+            <!-- Panel d'estat de la professora afegit -->
+            <div class="panel-estado">
+                <div class="dato-estado">
+                    <span class="etiqueta">Sistema</span>
+                    <span class="valor">Operativo</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Credibilidad</span>
+                    <span class="valor">Dudosa</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Expedientes abiertos</span>
+                    <span class="valor">1</span>
+                </div>
+            </div>
         </section>
     </main>
+
     <footer>
         <p>© 2024 Excusómetro. Todos los derechos reservados.</p>
         <p>Desarrollado por: Xavi Pérez</p>
-        <a href="https://github.com/xavisauque1/XaviPerez_Excusometro/tree/desarrollo">Repositorio en GitHub</a>
+        <a href="https://github.com/xavisauque1/XaviPerez_Excusometro/tree/desarrollo" target="_blank">Repositorio en GitHub</a>
     </footer>
-</body>
 
+    <!-- Avis del sistema tancat i ben ubicat -->
+    <div class="aviso-sistema">
+        Sistema operativo - Vigilancia activada
+    </div>
+</body>
 </html>
