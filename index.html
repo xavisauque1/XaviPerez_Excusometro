@@ -3,192 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental de para detectar excusas de alumnos">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
+    <meta name="description" content="Sistema experimental para analizar excusas para no ir al gimnasio">
+    <meta name="keywords" content="excusas, gimnasio, deporte, detector, excusómetro">
     <link rel="shortcut icon" href="Imagenes/android-brands-solid-full.svg" type="image/x-icon">
     <link rel="stylesheet" href="estilos.css">
-    <title>Excusómetro</title>
+    <title>Excusómetro Fit · Detector de Excusas de Gimnasio</title>
 </head>
 
 <body>
     <header>
-        <h1 id="titulo">Excusómetro</h1>
-        <p>Excusas que necesitan supervisión profesional</p>
+        <p>INSTITUTO DE ANÁLISIS DE EXCUSAS DEPORTIVAS</p>
+        <h1 id="titulo">EXCUSÓMETRO FIT</h1>
+        <p>Porque “el lunes empiezo en serio” merece una investigación científica.</p>
     </header>
 
     <nav>
-        <a href="#que-hacemos">Que hacemos?</a>
-        <a href="#valorar-excusas">Valorar excusas</a>
-        <a href="#detector-excusas">Detector de excusas</a>
+        <a href="#que-hacemos">¿Qué hacemos?</a>
+        <a href="#valorar-excusas">Archivo de clásicos</a>
+        <a href="#detector-excusas">Protocolo</a>
         <a href="#registro">Registrar excusa</a>
         <a href="#estado">Estado del sistema</a>
     </nav>
 
     <main>
         <section class="como" id="que-hacemos">
-            <h2>Que hacemos?</h2>
-            <p>Actualizamos excusas académicas mediante tecnologia poco fiable</p>
+            <h2>¿Qué hacemos aquí?</h2>
+            <p>
+                Analizamos excusas para saltarse el entrenamiento mediante tecnología de dudosa 
+                fiabilidad, control de cuotas pagadas sin usar y una gran cantidad de batidos de proteína.
+            </p>
             <ul>
-                <li>Github no funcionaba</li>
-                <li>Se me ha borrado</li>
-                <li>Mi perro se comió el trabajo</li>
-                <li>Mi ordenador se ha roto</li>
-                <li>Mi impresora no funciona</li>
-                <li>Mi internet no funciona</li>
+                <li>Hoy toca descanso activo</li>
+                <li>He comido demasiado tarde y me va a dar corte de digestión</li>
+                <li>Hace demasiado frío para salir de casa</li>
+                <li>Me noto una molestia rara en el hombro</li>
+                <li>Mañana hago el doble de tiempo y compenso</li>
+                <li>El gimnasio a esta hora está llenísimo</li>
             </ul>
         </section>
 
         <section class="como" id="valorar-excusas">
-            <h2>Excusas más frecuentes</h2>
+            <h2>Archivo de grandes clásicos</h2>
             <p>
-                Después de años de investigación de campo, estas son algunas de las
-                especies más frecuentes:
+                Después de años observando taquillas vacías en enero y febrero, estas son las 
+                excusas más frecuentes:
             </p>
 
-            <article class="excusa">
-                <h3>Yo juraría que lo había subido</h3>
-                <p>Excusa habitual cuando el archivo no aparece</p>
-                <a href="expediente.html">Abrir expediente →</a>
-            </article>
+            <div class="contenedor-excusas">
+                <article class="excusa">
+                    <span class="badge-excusa">FRECUENCIA: 94%</span>
+                    <h3>El lunes empiezo en serio</h3>
+                    <p>Clásico absoluto que se repite cada domingo por la noche sin excepción.</p>
+                    <a href="Paginas/expediente.html">Abrir expediente G-101 →</a>
+                </article>
 
-            <article class="excusa">
-                <h3>En mi ordenador sí funcionaba</h3>
-                <p>Una de las grandes aportaciones de la infomática</p>
-                <a href="expediente.html">Abrir expediente →</a>
-            </article>
+                <article class="excusa">
+                    <span class="badge-excusa">FRECUENCIA: 81%</span>
+                    <h3>Hoy solo hago cardio en casa</h3>
+                    <p>Diagnóstico deportivo que suele acabar viendo una serie en el sofá.</p>
+                    <a href="Paginas/expediente.html">Abrir expediente G-101 →</a>
+                </article>
 
-            <article class="excusa">
-                <h3>GitHub estaba raro</h3>
-                <p>Diagnóstico técnico ampliamente utilizado</p>
-                <a href="expediente.html">Abrir expediente →</a>
-            </article>
+                <article class="excusa">
+                    <span class="badge-excusa">FRECUENCIA: 67%</span>
+                    <h3>Se me ha olvidado lavar la ropa</h3>
+                    <p>Problema logístico de gravedad extrema que impide pisar la sala de pesas.</p>
+                    <a href="Paginas/expediente.html">Abrir expediente G-101 →</a>
+                </article>
+            </div>
 
-            <h3 id="ejemplos">Ejemplos:</h3>
-            <select id="excusa">
-                <option value="yo-juraria">Yo juraría que lo había subido</option>
-                <option value="en-mi-ordenador">En mi ordenador sí funcionaba</option>
-                <option value="github-raro">GitHub estaba raro</option>
-                <option value="pensaba-para-la-semana-que-viene">Pensaba que era para la semana que viene</option>
-                <option value="lo-tenia-hecho">Lo tenía hecho, pero no encuentro el archivo</option>
-            </select>
+            <div class="caja-selector">
+    <form action="Paginas/expediente.html" method="GET">
+        <label for="excusa">Explorar otras excusas archivadas:</label>
+        <select id="excusa" name="excusa">
+            <option value="lunes">El lunes empiezo en serio</option>
+            <option value="cardio">Hoy solo hago cardio en casa</option>
+            <option value="ropa">Se me ha olvidado lavar la ropa</option>
+            <option value="lluvia">Está lloviendo y no puedo ir</option>
+            <option value="agujetas">Aún tengo agujetas de hace dos semanas</option>
+        </select>
+        <button type="submit">Consultar expediente →</button>
+        </form>
+            </div>
         </section>
 
         <section class="evidencias">
             <h2>Evidencias recogidas</h2>
             <div class="grid-evidencias">
                 <figure class="evidencia">
-                    <img src="Imagenes/expediente1.png" alt="Imagen evidencia 1">
-                    <figcaption>Evidencia 01</figcaption>
+                    <img src="Imagenes/expediente1.png" alt="Evidencia deportiva 1">
+                    <figcaption>Evidencia 01 · Cuota mensual pagada y 0 accesos por torno</figcaption>
                 </figure>
                 <figure class="evidencia">
-                    <img src="Imagenes/expediente1.png" alt="Imagen evidencia 2">
-                    <figcaption>Evidencia 02</figcaption>
+                    <img src="Imagenes/expediente1.png" alt="Evidencia deportiva 2">
+                    <figcaption>Evidencia 02 · Zapatillas nuevas sin un solo rasguño</figcaption>
                 </figure>
             </div>
             <p class="volver">
-                <a href="expediente.html">Ver expediente completo →</a>
+                <a href="Paginas/expediente.html">Ver expediente completo →</a>
             </p>
         </section>  
         
         <section id="detector-excusas">
-            <h2>Detector de excusas</h2>
-            <p>Sistema experimental para analizar excusas academicas</p>
+            <h2>Protocolo oficial de análisis</h2>
+            <p>
+                Toda excusa para faltar al entrenamiento pasa por nuestro procedimiento 
+                técnico de verificación:
+            </p>
+            <ol>
+                <li>Escuchar la excusa manteniendo una expresión completamente neutral.</li>
+                <li>Comprobar si contiene las palabras “lunes”, “agujetas” o “descanso”.</li>
+                <li>Revisar cuándo fue la última vez que el sujeto preparó la mochila.</li>
+                <li>Evaluar el nivel de dramatismo de la supuesta lesión.</li>
+                <li>Emitir un veredicto definitivo sobre su fuerza de voluntad.</li>
+            </ol>
         </section>
 
         <section id="registro">
             <h2>Registrar una excusa</h2>
-            <p>Introdueix les teves dades i la declaració de l'incident:</p>
+            <p>Introduce los datos del entreno fallido y evaluaremos la credibilidad del caso:</p>
 
-            <form class="form-excusa" action="mailto:xavisauque1@gmail.com" method="POST">
+            <form class="form-excusa" action="Paginas/recibida.html" method="GET">
                 <div class="campo">
-                    <label for="nom">Nom:</label>
+                    <label for="nom">Nombre del deportista:</label>
                     <input type="text" id="nom" name="nom" required minlength="2" maxlength="50">
                 </div>
 
                 <div class="campo">
-                    <label for="email">Correu electrònic:</label>
+                    <label for="email">Correo electrónico:</label>
                     <input type="email" id="email" name="email" required>
                 </div>
 
                 <div class="campo">
-                    <label for="date">Fecha del incidente:</label>
+                    <label for="date">Fecha del entrenamiento saltado:</label>
                     <input type="date" id="date" name="date" required>
                 </div>
 
                 <div class="campo">
-                    <label for="poblacio">Població:</label>
-                    <select id="poblacio" name="poblacio" required>
-                        <option value="barcelona">Barcelona</option>
-                        <option value="girona">Girona</option>
-                        <option value="lleida">Lleida</option>
-                        <option value="tarragona">Tarragona</option>
-                        <option value="altres">Altres</option>
+                    <label for="racha">Días seguidos sin pisar el gimnasio:</label>
+                    <select id="racha" name="racha" required>
+                        <option value="">Selecciona un tramo</option>
+                        <option value="poco">Solo hoy (1 día)</option>
+                        <option value="medio">Esta semana entera</option>
+                        <option value="mucho">Desde el mes pasado</option>
                     </select>
                 </div>
 
                 <fieldset class="campo">
-                    <legend>Gènere:</legend>
-                    <label for="home">
-                        <input type="radio" id="home" name="genere" value="home" required>
-                        Home
+                    <legend>Motivo principal alegado:</legend>
+                    <label for="clima">
+                        <input type="radio" id="clima" name="motivo" value="clima" required>
+                        Culpa del clima (frío, calor o lluvia)
                     </label>
-                    <label for="dona">
-                        <input type="radio" id="dona" name="genere" value="dona" required>
-                        Dona
+                    <label for="lesion">
+                        <input type="radio" id="lesion" name="motivo" value="lesion" required>
+                        Molestia física misteriosa
                     </label>
-                    <label for="nocontesto">
-                        <input type="radio" id="nocontesto" name="genere" value="nocontesto" required>
-                        No contesto
-                    </label>
-                </fieldset>
-
-                <fieldset class="campo">
-                    <legend>Nacionalitat:</legend>
-                    <label for="espanya">
-                        <input type="radio" id="espanya" name="nacionalitat" value="espanya" required>
-                        Espanya
-                    </label>
-                    <label for="franca">
-                        <input type="radio" id="franca" name="nacionalitat" value="franca" required>
-                        França
-                    </label>
-                    <label for="altres">
-                        <input type="radio" id="altres" name="nacionalitat" value="altres" required>
-                        Altres
+                    <label for="tiempo">
+                        <input type="radio" id="tiempo" name="motivo" value="tiempo" required>
+                        Falta absoluta de tiempo libre
                     </label>
                 </fieldset>
 
                 <div class="campo campo-check">
                     <label for="accepto">
                         <input type="checkbox" id="accepto" name="accepto" required>
-                        Accepto els termes i condicions
+                        Confirmo que esta es mi versión oficial de los hechos
                     </label>
                 </div>
 
                 <div class="campo">
-                    <label for="comentari">Declaració completa:</label>
+                    <label for="comentari">Declaración completa:</label>
                     <textarea id="comentari" name="comentari" rows="6" minlength="20" maxlength="500" required></textarea>
                 </div>
 
-                <button type="submit">Enviar</button>
-                <button type="reset">Esborrar</button>
+                <button type="submit">Validar excusa</button>
+                <button type="reset">Borrar datos</button>
             </form>
         </section>
 
         <section id="estado">
-            <h2 id="estado-2">Estado del sistema</h2>
-            <p>Actualmente operativo y en funcionamiento</p>
-            <p>Índice de credibilidad medio del trimestre: información clasificada.</p>
+            <h2 id="estado-2">Estado actual del sistema</h2>
+            <p>Control de asistencia deportiva activo en tiempo real.</p>
 
-            <!-- Panel d'estat de la professora afegit -->
             <div class="panel-estado">
                 <div class="dato-estado">
                     <span class="etiqueta">Sistema</span>
                     <span class="valor">Operativo</span>
                 </div>
                 <div class="dato-estado">
-                    <span class="etiqueta">Credibilidad</span>
-                    <span class="valor">Dudosa</span>
+                    <span class="etiqueta">Credibilidad media</span>
+                    <span class="valor">Muy baja</span>
                 </div>
                 <div class="dato-estado">
                     <span class="etiqueta">Expedientes abiertos</span>
@@ -199,14 +204,13 @@
     </main>
 
     <footer>
-        <p>© 2024 Excusómetro. Todos los derechos reservados.</p>
+        <p>© 2026 Excusómetro Fit · Constancia, sudor y sospechas.</p>
         <p>Desarrollado por: Xavi Pérez</p>
         <a href="https://github.com/xavisauque1/XaviPerez_Excusometro/tree/desarrollo" target="_blank">Repositorio en GitHub</a>
     </footer>
 
-    <!-- Avis del sistema tancat i ben ubicat -->
     <div class="aviso-sistema">
-        Sistema operativo - Vigilancia activada
+        Sistema operativo · Vigilancia deportiva activada
     </div>
 </body>
 </html>

@@ -1,18 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 #titulo {
-    color: #ffae00; 
+    color: #00c896;
 }
 
 body {
     margin: 0;
-    background-color: lightgray;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: #222;
+    background-color: #eceff1;
+    font-family: 'Montserrat', Verdana, Geneva, Tahoma, sans-serif;
+    color: #141414;
 }
 
 h1 {
     font-size: 3em;
+    margin: 10px 0;
 }
 
 p {
@@ -26,13 +27,15 @@ header p {
 
 h2 {
     font-size: 1.5em;
+    margin-top: 0;
+    color: #141414;
 }
 
 header {
     padding: 40px;
     text-align: center;
-    background-color: #222;
-    color: aliceblue;
+    background-color: #141414;
+    color: #f8f9fa;
 }
 
 main {
@@ -42,73 +45,125 @@ main {
 }
 
 nav {
-    background-color: #6673ff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #00c896;
     padding: 16px;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
 }
 
 nav a {
-    color: white;
+    color: #141414;
     text-decoration: none;
     margin: 0 10px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: rgb(254, 248, 65);
+    color: #ffffff;
 }
 
 .como {
-    background-color: #babba7;
-    padding: 20px;
-    margin-bottom: 10px;
-}
-
-#como-funciona {
-    background-color: #babba7;
-    padding: 20px;
-    margin-bottom: 10px;
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 15px;
 }
 
 #estado {
-    background-color: #babba7;
-    padding: 20px;
-    margin-bottom: 10px;
+    background-color: #141414;
+    color: #f8f9fa;
+    padding: 25px;
+    margin-bottom: 15px;
 }
 
 #estado-2 {
-    background-color: #babba7;
-    padding: 20px;
+    color: #00c896;
     margin-bottom: 10px;
 }
 
 section {
-    margin-bottom: 10px;
-    padding: 20px;
-    background-color: #babba7;
+    margin-bottom: 15px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 0.1em solid #cfd8dc;
+}
+
+.contenedor-excusas {
+    display: flex;
+    gap: 1em;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
 }
 
 .excusa {
-    background-color: #dcdcd5;
-    padding: 15px;
-    margin-bottom: 15px;
-    border-left: 5px solid #6673ff;
+    flex: 1;
+    background-color: #f5f7f8;
+    padding: 1.2em;
+    border-top: 5px solid #00c896;
+    border-right: 0.1em solid #cfd8dc;
+    border-bottom: 0.1em solid #cfd8dc;
+    border-left: 0.1em solid #cfd8dc;
+    box-sizing: border-box;
+}
+
+.badge-excusa {
+    display: inline-block;
+    background-color: #141414;
+    color: #00c896;
+    font-size: 0.75em;
+    font-weight: bold;
+    padding: 0.25em 0.6em;
+    margin-bottom: 0.8em;
 }
 
 .excusa h3 {
     margin-top: 0;
-    color: #990018;
+    color: #d90429;
+    font-size: 1.15em;
+}
+
+.caja-selector {
+    background-color: #f5f7f8;
+    padding: 1.2em;
+    border: 0.1em solid #cfd8dc;
+}
+
+.caja-selector label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.6em;
+    color: #141414;
+}
+
+.caja-selector button {
+    margin-top: 0.8em;
+    padding: 0.8em 1.2em;
+    background-color: #141414;
+    color: #00c896;
+    border: 0.12em solid #141414;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.caja-selector button:hover {
+    background-color: #00c896;
+    color: #141414;
 }
 
 footer {
     padding: 20px;
     text-align: center;
-    background-color: #222;
-    color: white;
+    background-color: #141414;
+    color: #ffffff;
 }
 
 footer a {
-    color: #ffae00;
+    color: #00c896;
     text-decoration: none;
     font-weight: bold;
 }
@@ -118,7 +173,7 @@ footer a:hover {
 }
 
 main a {
-    color: #990018;
+    color: #d90429;
     font-weight: bold;
     text-decoration: none;
 }
@@ -126,8 +181,6 @@ main a {
 main a:hover {
     text-decoration: underline;
 }
-
-/* --- ESTILS DE L'EXPEDIENT I ELEMENTS ESTRUCTURALS --- */
 
 .expediente header {
     background-image: url('Imagenes/Fondo-expediente.png');
@@ -144,10 +197,10 @@ main a:hover {
     position: absolute;
     top: 1em;
     right: 1em;
-    background-color: crimson;
-    color: ghostwhite;
+    background-color: #d90429;
+    color: #ffffff;
     padding: 0.4em 0.7em;
-    border: 0.15em solid ghostwhite;
+    border: 0.15em solid #ffffff;
     font-weight: 700;
 }
 
@@ -159,22 +212,23 @@ main a:hover {
     width: 12em;
     float: left;
     margin-right: 1em;
-    margin-bottom: .5em;
-    border: 0.15em solid #222;
+    margin-bottom: 0.5em;
+    border: 0.15em solid #141414;
 }
 
 .panel-estado {
     margin-top: 1.5em;
     display: flex;
     gap: 1em;
+    flex-wrap: wrap;
 }
 
 .dato-estado {
     background-color: #ffffff;
-    color: #000000;
+    color: #141414;
     padding: 1em;
     margin-bottom: 0.75em;
-    border: 0.15em solid #d7ff3f;
+    border: 0.15em solid #00c896;
     flex: 1;
     box-sizing: border-box;
 }
@@ -183,24 +237,24 @@ main a:hover {
     font-weight: 700;
     display: block;
     font-size: 0.85em;
-    margin-bottom: .3em;
+    margin-bottom: 0.3em;
 }
 
 .valor {
-    color: crimson;
+    color: #ffffff;
     display: inline-block;
-    background-color: #d7ff3f;
-    padding: .3em .6em;
-    border: 0.1em solid #11a743;
+    background-color: #d90429;
+    padding: 0.3em 0.6em;
+    border: 0.1em solid #141414;
     font-weight: bold;
 }
 
 .nivel-credibilidad {
-    background-color: crimson;
+    background-color: #d90429;
     color: #ffffff;
     padding: 0.4em 0.7em;
     margin-top: 0.5em;
-    border: 0.1em solid #11a743;
+    border: 0.1em solid #141414;
     display: inline-block;
     font-weight: bold;
 }
@@ -212,10 +266,10 @@ main a:hover {
 }
 
 .evidencia {
-    background-color: #f4fb73;
+    background-color: #f5f7f8;
     padding: 1em;
     margin: 1em 0;
-    border: 0.15em solid #222;
+    border: 0.15em solid #141414;
     box-sizing: border-box;
 }
 
@@ -229,7 +283,7 @@ main a:hover {
     margin-top: 0.75em;
     font-size: 0.9em;
     font-weight: 700;
-    color: #222;
+    color: #141414;
 }
 
 .volver {
@@ -240,15 +294,13 @@ main a:hover {
     position: fixed;
     right: 1em;
     bottom: 1em;
-    background-color: #222222;
-    color: ghostwhite;
-    padding: .6em 1em;
-    border: .1em solid ghostwhite;
+    background-color: #141414;
+    color: #00c896;
+    padding: 0.6em 1em;
+    border: 0.1em solid #00c896;
     font-size: 0.9em;
     z-index: 1000;
 }
-
-/* --- ESTILS DEL FORMULARI --- */
 
 .form-excusa {
     max-width: 45em;
@@ -269,9 +321,9 @@ input[type="text"], input[type="email"], input[type="date"], select, textarea {
     width: 100%;
     box-sizing: border-box;
     padding: 0.8em;
-    background-color: ghostwhite;
-    color: #171717;
-    border: 0.12em solid #171717;
+    background-color: #f8f9fa;
+    color: #141414;
+    border: 0.12em solid #141414;
     font: inherit;
 }
 
@@ -280,13 +332,13 @@ textarea {
 }
 
 input:focus, select:focus, textarea:focus {
-    outline: 2px solid #6673ff;
+    outline: 2px solid #00c896;
     outline-offset: 0.15em;
 }
 
 fieldset.campo {
     padding: 1em;
-    border: 0.12em solid #171717;
+    border: 0.12em solid #141414;
 }
 
 fieldset.campo label {
@@ -297,11 +349,100 @@ fieldset.campo label {
 .form-excusa button {
     display: inline-block;
     padding: 0.8em 1.2em;
-    background-color: #6673ff;
-    color: rgb(253, 241, 2);
-    border: 0.12em solid #171717;
+    background-color: #141414;
+    color: #00c896;
+    border: 0.12em solid #141414;
     font: inherit;
     font-weight: bold;
     cursor: pointer;
     margin-right: 0.5em;
+}
+
+.form-excusa button:hover {
+    background-color: #00c896;
+    color: #141414;
+}
+
+.confirmacion {
+    background-color: #141414;
+    color: #f8f9fa;
+    text-align: center;
+}
+
+.mensaje-confirmacion {
+    background-color: #ffffff;
+    color: #141414;
+    padding: 3em 2em;
+    margin-top: 4em;
+    border: 0.2em solid #00c896;
+}
+
+.codigo-confirmacion {
+    display: inline-block;
+    background-color: #00c896;
+    color: #141414;
+    padding: 0.4em 0.8em;
+    font-weight: bold;
+}
+
+@media (max-width: 48rem) {
+    body {
+        padding-bottom: 4em;
+    }
+
+    .contenedor-excusas {
+        flex-direction: column;
+    }
+    
+    .grid-evidencias {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 0.85em;
+    }
+    
+    h1 {
+        font-size: 2.2em;
+    }
+
+    header {
+        padding: 2.5em 1.5em;
+    }
+
+    section {
+        padding: 1.5em;
+    }
+
+    .sello-clasificado {
+        position: static;
+        display: inline-block;
+        margin-bottom: 1em;
+    }
+
+    .foto-caso {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 1em;
+    }
+
+    .panel-estado {
+        flex-direction: column;
+    }
+
+    .aviso-sistema {
+        left: 1em;
+        right: 1em;
+        bottom: 1em;
+        text-align: center;
+    }
 }
